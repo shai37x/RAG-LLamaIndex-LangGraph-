@@ -1,0 +1,15 @@
+llama-index-core
+chromadb
+sentence-transformers
+transformers
+huggingface-hub
+llama-index-llms-ollama
+llama-index-llms-groq
+llama-index-embeddings-huggingface
+streamlit 
+llama-index-vector-stores-chroma
+langgraph
+langchain
+langchain-core
+langchain-community
+python-dotenv

@@ -1,0 +1,103 @@
+# Shine V
+
+**Location:** Kozhikode, Kerala, India  
+**Email:** shinevmadathilpayyoli@gmail.com  
+**Phone:** +91-9946362436  
+**LinkedIn:** [www.linkedin.com/in/shine-v-](www.linkedin.com/in/shine-v-)  
+**GitHub:** [www.github.com/shai37x](www.github.com/shai37x)
+
+## Professional Summary
+
+Aspiring Data Analyst and Automation Enthusiast with skills in Python, SQL, Power BI, Excel, and Machine Learning. Experience in React, Flask and MySQL for web development. Exploring deep learning NLP, RAG, LLM integration, Model Tracking, Hyperparameter tuning and workflow automation to solve real-world business problems through data and AI.
+
+## Technical Skills
+
+### Languages
+- Python
+- SQL
+- R
+- JavaScript
+
+### Frameworks
+- Pandas
+- Numpy
+- Scikit-Learn
+- TensorFlow
+- Matplotlib
+- React
+- Flask
+- FastAPI
+
+### Tools
+- Power BI
+- Excel
+- Tableau
+- MySQL
+- MS SQL Server
+- Git
+- N8n
+- MLflow
+
+### Platforms
+- PyCharm
+- Jupyter Notebook
+- Visual Studio Code
+- Google Colab
+
+## Professional Experience
+
+### Data Science Intern | Edureka
+**Duration:** Oct 2024 – Mar 2025
+
+- Proficient in Python, Pandas, NumPy, and scikit-learn for data manipulation, machine learning and EDA
+- Skilled in SQL, Tableau, and Jupyter Notebook for efficient data querying, visualization, and workflow development
+- Gained exposure to Deep Learning (CNN, RNN, LSTM), NLP (NLTK), feature extraction techniques, and TensorFlow for building neural models and text-based solutions
+
+## Projects
+
+### AI-Powered RAG Agents with Multi-Model Integration and MCP Protocol
+
+- Built RAG chatbots using open-source LLMs with vector database integration and MCP client connecting to Claude Desktop for cross-platform AI workflows
+- Developed custom AI agent with Gmail/Google Sheets integration, optimized system prompts, and n8n workflow automation for lead generation and contact management
+
+### Greyscale – Photographer Booking Platform
+
+- Developed a full-stack platform using React, Node.js, Express.js, MySQL for booking photographer
+- Followed the MVC architecture to separate business logic, routing across models, controllers, and views
+- Implemented role-based modules (User, Staff, Admin) for booking, portfolio management
+
+### AI Chat Agent – Python
+
+- Developed an AI agent application using FastAPI backend and Streamlit frontend, powered by LangGraph's React agent with Groq LLMs
+- Integrated external tools Tavily search with schema validation and agent state handling for dynamic reasoning
+- Enabled observability with LangSmith, tracking agent reasoning steps, model outputs, and debugging workflows
+
+### House Price Forecasting using GridSearchCV and MLflow
+
+- Built regression model with GridSearchCV hyperparameter tuning (24 combos × 3-fold CV)
+- Utilized MLflow for experiment tracking, parameter logging, signature inference, and version control
+- Ensured reproducibility and deployment readiness through structured model logging and artifact management
+
+## Education
+
+### Master of Computer Application
+**Institution:** College of Engineering Vadakara  
+**Location:** Kozhikode, Kerala  
+**Duration:** 2022-25
+
+### Bachelor in Computer Application
+**Institution:** SN College Vadakara  
+**Location:** Kozhikode, Kerala  
+**Duration:** 2017-20
+
+## Certifications
+
+- Data Analysis with Python | IBM SkillsBuild
+- Database Management with Microsoft SQL Server | Edureka
+
+## Languages
+
+- English
+- Hindi
+- Tamil
+- Malayalam
